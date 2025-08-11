@@ -26,3 +26,11 @@ X O _  ->  X O _
 
 _ _ _      _ O _
 ```
+
+# How to run the Script
+
+
+``` python
+❯ python tic-tac-toe.py
+Number of possible valid, completed game states: 958
+```
